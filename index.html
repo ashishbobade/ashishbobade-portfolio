@@ -1,143 +1,156 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ashish Bobade — Technical Project Manager and Agile Delivery Leader with extensive experience leading enterprise technology and transformation initiatives. He brings a strong blend of strategic program leadership, Agile execution, and technical understanding, with expertise in scaling cross-functional teams, driving SAFe and Scrum adoption, and delivering complex AI Platform including Agetic, Conversational AI, cloud modernization, and digital transformation programs.">
-  <meta name="theme-color" content="#101d32">
-  <title>Ashish Bobade | Technical Project Manager & Agile Delivery Leader</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--ink:#142238;--muted:#607086;--navy:#101d32;--blue:#2e6be6;--cyan:#65d4d0;--paper:#f5f7fb;--line:#e3e9f1;--white:#fff;--max:1120px}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;width:100%;overflow-x:hidden}
-    body{margin:0;width:100%;overflow-x:hidden;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
-    a{color:inherit;text-decoration:none}
-    .wrap{width:min(var(--max),calc(100% - 44px));margin:0 auto}
-    .nav{position:sticky;top:0;z-index:10;width:100%;background:rgba(16,29,50,.94);backdrop-filter:blur(14px);color:white;border-bottom:1px solid rgba(255,255,255,.1)}
-    .navin{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.04em;white-space:nowrap}.brand span{color:var(--cyan)}
-    .links{display:flex;gap:24px;font-size:13px;color:#d4deeb}.links a:hover{color:var(--cyan)}
-    .hero{width:100%;background:radial-gradient(circle at 80% 20%,rgba(46,107,230,.28),transparent 32%),linear-gradient(125deg,#101d32 0%,#172c4a 68%,#1b3b5a 100%);color:white;padding:92px 0 82px;overflow:hidden}
-    .eyebrow{color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
-    h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.2;margin:0;overflow-wrap:break-word}
-    h1{font-size:clamp(36px,6vw,68px);letter-spacing:-.045em;margin:16px 0}
-    .hero h1 em{font-style:normal;color:var(--cyan)}.lead{max-width:730px;font-size:18px;color:#d8e2ef;margin:0 0 28px}
-    .hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 32px}.pill{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 13px;font-size:12px;color:#e7eef7;background:rgba(255,255,255,.06)}
-    .actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:8px;font-weight:700;font-size:14px;transition:.2s}
-    .primary{background:var(--cyan);color:#10243a}.primary:hover{transform:translateY(-2px);filter:brightness(1.04)}.secondary{border:1px solid rgba(255,255,255,.35);color:white}.secondary:hover{background:rgba(255,255,255,.1)}
-    section{width:100%;padding:76px 0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}.kicker{color:var(--blue);font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:800;margin-bottom:10px}
-    h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.035em}.intro{max-width:700px;color:var(--muted);margin:12px 0 0}
-    .profile-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:0 10px 30px rgba(20,34,56,.035)}
-    .profile-copy{font-size:16px;color:#42536a;margin:0}.principles{display:grid;gap:15px}.principle strong{display:block;font-family:Manrope,sans-serif;font-size:14px}.principle span{font-size:13px;color:var(--muted)}
-    .metrics{background:#eaf0f8}.metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.metric{background:var(--navy);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:23px;box-shadow:0 10px 26px rgba(16,29,50,.12)}.metric b{display:block;font:800 clamp(26px,3vw,36px) Manrope,sans-serif;color:var(--cyan);letter-spacing:-.04em}.metric span{display:block;color:#d8e2ef;font-size:13px;margin-top:8px;line-height:1.45}
-    .note{font-size:12px;color:#738197;margin-top:14px}
-    .competencies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.comp{padding:22px;background:#e8f0fc;border:1px solid #d1e0f7;border-radius:14px}.comp h3{font-size:16px;margin-bottom:9px;color:var(--ink)}.comp p{margin:0;color:#42536a;font-size:13px}
-    .timeline{display:grid;gap:14px}.job{display:grid;grid-template-columns:205px minmax(0,1fr);gap:24px;background:white;border:1px solid var(--line);border-radius:14px;padding:23px}.date{font-size:12px;color:var(--blue);font-weight:800;letter-spacing:.04em}.company{font:700 17px Manrope,sans-serif}.role{font-size:13px;color:var(--muted);margin-top:4px}.job ul{padding-left:18px;margin:0;color:#4c5d72;font-size:14px}.job li+li{margin-top:6px}
-    .tech{display:flex;flex-wrap:wrap;gap:9px}.tag{padding:8px 12px;background:white;border:1px solid var(--line);border-radius:8px;font-size:13px;color:#40536b}
-    .cert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.cert{background:white;border:1px solid var(--line);border-radius:14px;padding:22px}.cert h3{font-size:15px;margin-bottom:8px}.cert p{font-size:13px;color:var(--muted);margin:0}
-    .contact{background:var(--navy);color:white}.contact .intro{color:#c4d0df}.contactbox{display:flex;justify-content:space-between;align-items:center;gap:25px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);padding:28px;border-radius:16px;margin-top:28px}.contactbox p{margin:6px 0 0;color:#c4d0df;font-size:14px}
-    footer{width:100%;background:#0b1525;color:#9eacc0;padding:22px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:860px){.links{gap:12px}.links a:nth-child(n+4){display:none}.profile-grid{grid-template-columns:1fr}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.competencies{grid-template-columns:repeat(2,minmax(0,1fr))}.job{grid-template-columns:1fr;gap:10px}.contactbox{align-items:flex-start;flex-direction:column}}
-    @media(max-width:520px){.wrap{width:calc(100% - 30px)}.navin{height:62px}.links{font-size:11px;gap:10px}.hero{padding:64px 0 56px}.lead{font-size:16px}section{padding:54px 0}.metric-grid,.competencies,.cert-grid{grid-template-columns:1fr}.metric{padding:18px}.panel{padding:20px}.section-top{display:block}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ashish Bobade — Technical Project Manager and Agile Delivery Leader with extensive experience leading enterprise technology and transformation initiatives. He brings a strong blend of strategic program leadership, Agile execution, and technical understanding, with expertise in scaling cross-functional teams, driving SAFe and Scrum adoption, and delivering complex AI Platform including Agetic, Conversational AI, cloud modernization, and digital transformation programs..">
+<meta name="theme-color" content="#101d32">
+<title>Ashish Bobade | Technical Project Manager & Agile Delivery Leader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#142238;--muted:#607086;--navy:#101d32;--blue:#2e6be6;--cyan:#65d4d0;--paper:#f5f7fb;--line:#e3e9f1;--white:#fff;--max:1120px}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+.nav{position:sticky;top:0;z-index:10;background:rgba(16,29,50,.94);backdrop-filter:blur(14px);color:white;border-bottom:1px solid rgba(255,255,255,.1)}
+.navin{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.04em}.brand span{color:var(--cyan)}
+.links{display:flex;gap:24px;font-size:13px;color:#d4deeb}.links a:hover{color:var(--cyan)}
+.hero{background:radial-gradient(circle at 80% 20%,rgba(46,107,230,.28),transparent 32%),linear-gradient(125deg,#101d32 0%,#172c4a 68%,#1b3b5a 100%);color:white;padding:92px 0 82px;overflow:hidden}
+.eyebrow{color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.2;margin:0}h1{font-size:clamp(42px,6vw,68px);letter-spacing:-.045em;margin:16px 0}
+.hero h1 em{font-style:normal;color:var(--cyan)}.lead{max-width:730px;font-size:18px;color:#d8e2ef;margin:0 0 28px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 32px}.pill{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 13px;font-size:12px;color:#e7eef7;background:rgba(255,255,255,.06)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:8px;font-weight:700;font-size:14px;transition:.2s}
+.primary{background:var(--cyan);color:#10243a}.primary:hover{transform:translateY(-2px);filter:brightness(1.04)}.secondary{border:1px solid rgba(255,255,255,.35);color:white}.secondary:hover{background:rgba(255,255,255,.1)}
+section{padding:76px 0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}.kicker{color:var(--blue);font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:800;margin-bottom:10px}
+h2{font-size:clamp(28px,4vw,38px);letter-spacing:-.035em}.intro{max-width:700px;color:var(--muted);margin:12px 0 0}
+.profile-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:24px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:0 10px 30px rgba(20,34,56,.035)}
+.profile-copy{font-size:16px;color:#42536a;margin:0}.principles{display:grid;gap:15px}.principle strong{display:block;font-family:Manrope,sans-serif;font-size:14px}.principle span{font-size:13px;color:var(--muted)}
+.metrics{background:#eaf0f8}.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.metric{background:white;border:1px solid #dfe7f1;border-radius:14px;padding:23px}.metric b{display:block;font:800 clamp(26px,3vw,36px) Manrope,sans-serif;color:var(--blue);letter-spacing:-.04em}.metric span{display:block;color:#56677e;font-size:13px;margin-top:8px;line-height:1.45}
+.note{font-size:12px;color:#738197;margin-top:14px}
+.competencies{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.comp{padding:22px;background:white;border:1px solid var(--line);border-radius:14px}.comp h3{font-size:16px;margin-bottom:9px}.comp p{margin:0;color:var(--muted);font-size:13px}
+.timeline{display:grid;gap:14px}.job{display:grid;grid-template-columns:205px 1fr;gap:24px;background:white;border:1px solid var(--line);border-radius:14px;padding:23px}.date{font-size:12px;color:var(--blue);font-weight:800;letter-spacing:.04em}.company{font:700 17px Manrope,sans-serif}.role{font-size:13px;color:var(--muted);margin-top:4px}.job ul{padding-left:18px;margin:0;color:#4c5d72;font-size:14px}.job li+li{margin-top:6px}
+.tech{display:flex;flex-wrap:wrap;gap:9px}.tag{padding:8px 12px;background:white;border:1px solid var(--line);border-radius:8px;font-size:13px;color:#40536b}
+.cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cert{background:white;border:1px solid var(--line);border-radius:14px;padding:22px}.cert h3{font-size:15px;margin-bottom:8px}.cert p{font-size:13px;color:var(--muted);margin:0}
+.contact{background:var(--navy);color:white}.contact .intro{color:#c4d0df}.contactbox{display:flex;justify-content:space-between;align-items:center;gap:25px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);padding:28px;border-radius:16px;margin-top:28px}.contactbox p{margin:6px 0 0;color:#c4d0df;font-size:14px}
+footer{background:#0b1525;color:#9eacc0;padding:22px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.links{gap:12px}.links a:nth-child(n+4){display:none}.profile-grid{grid-template-columns:1fr}.metric-grid{grid-template-columns:repeat(2,1fr)}.competencies{grid-template-columns:repeat(2,1fr)}.job{grid-template-columns:1fr;gap:10px}.contactbox{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.wrap{width:min(var(--max),calc(100% - 30px))}.navin{height:62px}.links{font-size:11px;gap:10px}.hero{padding:68px 0 62px}.lead{font-size:16px}section{padding:58px 0}.metric-grid,.competencies,.cert-grid{grid-template-columns:1fr 1fr}.metric{padding:16px}.panel{padding:21px}.section-top{display:block}}
+</style>
 </head>
 <body>
-  <header class="nav">
-    <div class="wrap navin">
-      <a class="brand" href="#home">ASHISH<span> </span> BOBADE</a>
-      <nav class="links" aria-label="Main navigation">
-        <a href="#profile">Profile</a><a href="#impact">Impact</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="wrap">
-        <div class="eyebrow">Technical Project Management · Enterprise Agile Delivery</div>
-        <h1>Turning complex technology<br>programs into <em>business outcomes.</em></h1>
-        <p class="lead">Technical Project Manager and Agile Delivery Leader with extensive experience leading enterprise technology and transformation initiatives. He brings a strong blend of strategic program leadership, Agile execution, and technical understanding, with expertise in scaling cross-functional teams, driving SAFe and Scrum adoption, and delivering complex AI Platform including Agetic, Conversational AI, cloud modernization, and digital transformation programs.</p>
-        <div class="hero-meta">
-          <span class="pill">Enterprise Program Leadership</span><span class="pill">AI & Digital Transformation</span><span class="pill">SAFe / Agile Delivery</span><span class="pill">Stakeholder Management</span>
-        </div>
-        <div class="actions">
-          <a class="btn primary" href="assets/Ashish_Bobade_Resume.docx" download>Download Resume ↓</a>
-          <a class="btn secondary" href="#experience">Explore Experience</a>
-          <a class="btn secondary" href="mailto:ashish.bobade@outlook.com">Contact Ashish</a>
-          <a class="btn secondary" href="https://www.linkedin.com/in/ashishbobade/">LinkedIn</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="profile">
-      <div class="wrap">
-        <div class="section-top"><div><div class="kicker">01 / Executive Profile</div><h2>Leadership grounded in delivery.</h2><p class="intro">A blend of strategic program leadership, technical fluency and disciplined execution across complex enterprise environments.</p></div></div>
-        <div class="profile-grid">
-          <div class="panel">
-            <p class="profile-copy">Ashish brings together program management, Agile delivery and a strong technical foundation to align product, engineering, data, infrastructure, vendors and business stakeholders. His experience spans the full delivery lifecycle—from strategy, planning and governance through development, release, cutover and production stabilization. He is experienced in leading cross-functional and distributed teams, managing interdependent workstreams, improving delivery predictability, and translating business priorities into measurable technology outcomes.</p>
-          </div>
-          <div class="panel principles">
-            <div class="principle"><strong>Strategic execution</strong><span>Roadmaps, milestones, portfolio alignment and delivery governance.</span></div>
-            <div class="principle"><strong>People leadership</strong><span>Cross-functional team leadership, coaching and stakeholder alignment.</span></div>
-            <div class="principle"><strong>Technical breadth</strong><span>AI/ML, data engineering, cloud, APIs, microservices and telecom platforms.</span></div>
-            <div class="principle"><strong>Operational discipline</strong><span>Risk, dependencies, releases, cutovers and continuous improvement.</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="metrics" id="impact">
-      <div class="wrap">
-        <div class="kicker">02 / Selected Business Impact</div><h2>Outcomes that matter.</h2>
-        <p class="intro">Selected results from enterprise programs and platforms led or supported across prior roles.</p>
-        <div class="metric-grid" style="margin-top:26px">
-          <div class="metric"><b>\$537M+</b><span>Customer lifetime value retained through an AI-powered customer-to-agent routing platform.</span></div>
-          <div class="metric"><b>\$46.3M</b><span>Annual revenue increase associated with the Verizon AI platform.</span></div>
-          <div class="metric"><b>15%</b><span>Customer churn reduction associated with the AI-powered routing initiative.</span></div>
-          <div class="metric"><b>\$200M+</b><span>Annual upsell opportunity enabled by Cisco location-intelligence capabilities.</span></div>
-        </div>
-        <p class="note">Additional program result: at Lumen, AIOps initiatives reduced production incidents by approximately 70%. Cisco's program also reduced oversold liability from approximately 20% to below 2% and improved search performance by 95%.</p>
-      </div>
-    </section>
-
-    <section id="expertise">
-      <div class="wrap">
-        <div class="kicker">03 / Leadership & Core Competencies</div><h2>Leading across the whole program lifecycle.</h2>
-        <div class="competencies" style="margin-top:26px">
-          <div class="comp"><h3>Program & Portfolio Management</h3><p>Enterprise program execution, integrated planning, roadmaps, milestones, budgets, forecasting and portfolio alignment.</p></div>
-          <div class="comp"><h3>Agile & SAFe Leadership</h3><p>Agile transformation, ART coordination, PI planning, Scrum, Kanban, coaching and continuous improvement.</p></div>
-          <div class="comp"><h3>Governance & Stakeholders</h3><p>Executive steering, stakeholder communications, decision support, vendor management and escalation leadership.</p></div>
-          <div class="comp"><h3>Risk & Delivery Controls</h3><p>RAID management, cross-team dependencies, capacity planning, delivery metrics, OKRs and KPIs.</p></div>
-          <div class="comp"><h3>Release & Transformation</h3><p>Release governance, cutover planning, deployment readiness, go-live execution and post-production stabilization.</p></div>
-          <div class="comp"><h3>Technology Programs</h3><p>AI/ML, cloud migration, data engineering, application modernization, APIs and enterprise platform integration.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience" style="background:#eef2f7">
-      <div class="wrap">
-        <div class="kicker">04 / Career Journey</div><h2>Professional experience</h2>
-        <p class="intro">Progressive experience spanning technical delivery, solution architecture, quality leadership and enterprise program management.</p>
-        <div class="timeline" style="margin-top:26px">
-          <article class="job"><div><div class="date">JUN 2026 — PRESENT</div><div class="company">Comcast</div><div class="role">Technical Project Manager / Agile Scrum Master<br>Philadelphia, PA</div></div><ul><li>Lead cross-functional Agile delivery across Xfinity Assistant agentic conversational capabilities for customer account and service journeys.</li><li>Coordinate transition of legacy experiences to Google ADK, Gemini Enterprise for Customer Experience (GECX) and Sierra agentic platforms.</li><li>Drive PI and sprint planning, backlog readiness, release governance, risk/dependency management and executive reporting.</li></ul></article>
-          <article class="job"><div><div class="date">NOV 2023 — MAY 2026</div><div class="company">Verizon Communications</div><div class="role">Project Manager / Agile Delivery Lead<br>Dallas, TX</div></div><ul><li>Led a business-critical AI/ML customer-to-agent routing program using a PyTorch transformer and Mixture-of-Experts architecture, supporting approximately 25,000 Voice and FiOS agents.</li><li>Program outcomes included \$537M+ retained customer lifetime value, \$46.3M annual revenue increase and 15% customer churn reduction.</li><li>Directed delivery across AI/ML, data engineering, platform, infrastructure and vendor teams; governed milestones, capacity, risks, releases, cutover and stabilization.</li></ul></article>
-          <article class="job"><div><div class="date">AUG 2022 — OCT 2023</div><div class="company">Cisco Systems</div><div class="role">Agile Scrum Lead / Project Manager<br>San Jose, CA</div></div><ul><li>Led enterprise Agile delivery for a geospatial location-intelligence platform supporting service and logistics decisions.</li><li>Program results included \$200M+ annual upsell opportunity, oversold liability reduced from approximately 20% to below 2%, and 95% improvement in search performance.</li><li>Coordinated ART execution, PI planning, cross-team dependencies, application modernization, SAP/CRM integrations and Snowflake migration.</li></ul></article>
-          <article class="job"><div><div class="date">MAR 2022 — JUL 2022</div><div class="company">American Express</div><div class="role">Agile Champion / Technical Project Manager<br>Phoenix, AZ</div></div><ul><li>Coordinated Agile teams delivering merchant payment-processing and travel-platform modernization initiatives.</li><li>Led SAFe/Scrum execution, capacity and dependency management, stakeholder alignment and delivery governance; partnered with DevSecOps teams on automated security controls in CI/CD.</li></ul></article>
-          <article class="job"><div><div class="date">NOV 2017 — FEB 2022</div><div class="company">Lumen Technologies</div><div class="role">Project Manager / Scrum Master<br>Monroe, LA · Tech Mahindra implementation partner</div></div><ul><li>Managed enterprise platform, cloud migration, microservices, CRM, service fulfillment and telecom modernization initiatives.</li><li>Led distributed Agile teams and workstreams, managing program plans, PI objectives, risks, dependencies, release readiness and production support.</li><li>Led AIOps initiatives that reduced production incidents by approximately 70%; also delivered Azure migration, billing-data conversion, Salesforce enhancements and API/microservices integration.</li></ul></article>
-          <article class="job"><div><div class="date">DEC 2016 — OCT 2017</div><div class="company">CenturyLink</div><div class="role">Solution Architect<br>Denver, CO · Tech Mahindra implementation partner</div></div><ul><li>Designed OSS/BSS solutions for order capture, order management, provisioning and omnichannel fulfillment; defined APIs, integrations and system interaction flows.</li><li>Supported platform modernization using microservices, containers, Kubernetes and CI/CD, aligned with TM Forum SID/eTOM frameworks.</li></ul></article>
-          <article class="job"><div><div class="date">NOV 2012 — NOV 2016</div><div class="company">CenturyLink</div><div class="role">Project Manager / QA Manager<br>Pune, India · Tech Mahindra implementation partner</div></div><ul><li>Managed telecom and network-service delivery, including integrated plans, schedules, budgets, resource utilization, RAID, UAT, cutover and post-production support.</li><li>Led client and executive governance, quality reporting, process maturity and continuous improvement; supported CMMI-aligned practices.</li></ul></article>
-          <article class="job"><div><div class="date">JUN 2009 — OCT 2012</div><div class="company">Qwest Communications</div><div class="role">Test Architect<br>Dublin, OH · Tech Mahindra implementation partner</div></div><ul><li>Led global QA teams and enterprise test strategy across UI, API, BDD and order-provisioning systems; governed test automation and release quality.</li></ul></article>
-          <article class="job"><div><div class="date">AUG 2005 — MAY 2009</div><div class="company">Earlier Engineering & QA Roles</div><div class="role">Qwest Communications · Venture Infotek (now Atos) · Tata Infotech (now TCS)<br>Pune and Mumbai, India</div></div><ul><li>Built foundational experience in software engineering, test engineering and test leadership.</li></ul></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="technology">
-      <div class="wrap">
-        <div class="kicker">05 / Technology & Domain Knowledge</div><h2>Technical fluency across enterprise ecosystems.</h2>
-        <p class="intro">Technology breadth to engage engineering teams, understand architectural dependencies and guide complex delivery.</p>
-        <div class="tech" style="margin-top:24px">
-          <span class="tag">PyTorch</span><span class="tag">Transformer Models</span><span class="tag">Mixture of Experts</span><span class="tag">Vertex AI</span><span class="tag">Google ADK</span><span class="tag">BigQuery</span><span class="tag">Azure</span><span class="tag">AWS</span><span class="tag">Microservices</span><span class="tag">REST APIs</span><span class="tag">Kafka</span><span class="tag">Kubernetes</span><span class="tag">OpenShift</span><span class="tag">ETL / Data
+<header class="nav">
+<div class="wrap navin">
+<a class="brand" href="#home">ASHISH<span> </span> BOBADE</a>
+<nav class="links" aria-label="Main navigation">
+<a href="#profile">Profile</a><a href="#impact">Impact</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="wrap">
+<div class="eyebrow">Technical Project Management · Enterprise Agile Delivery</div>
+<h1>Turning complex technology<br>programs into <em>business outcomes.</em></h1>
+<p class="lead"> Technical Project Manager and Agile Delivery Leader with extensive experience leading enterprise technology and transformation initiatives. He brings a strong blend of strategic program leadership, Agile execution, and technical understanding, with expertise in scaling cross-functional teams, driving SAFe and Scrum adoption, and delivering complex AI Platform including Agetic, Conversational AI, cloud modernization, and digital transformation programs</p>
+<div class="hero-meta">
+<span class="pill">Enterprise Program Leadership</span><span class="pill">AI & Digital Transformation</span><span class="pill">SAFe / Agile Delivery</span><span class="pill">Stakeholder Management</span>
+</div>
+<div class="actions">
+<a class="btn primary" href="assets/Ashish_Bobade_Resume.docx" download>Download Resume ↓</a>
+<a class="btn secondary" href="#experience">Explore Experience</a>
+<a class="btn secondary" href="mailto:ashish.bobade@outlook.com">Contact Ashish</a>
+<a class="btn secondary" href="https://www.linkedin.com/in/ashishbobade/">LinkedIn</a>
+</div>
+</div>
+</section>
+<section id="profile">
+<div class="wrap">
+<div class="section-top"><div><div class="kicker">01 / Executive Profile</div><h2>Leadership grounded in delivery.</h2><p class="intro">A blend of strategic program leadership, technical fluency and disciplined execution across complex enterprise environments.</p></div></div>
+<div class="profile-grid">
+<div class="panel">
+<p class="profile-copy">Ashish brings together program management, Agile delivery and a strong technical foundation to align product, engineering, data, infrastructure, vendors and business stakeholders. His experience spans the full delivery lifecycle—from strategy, planning and governance through development, release, cutover and production stabilization. He is experienced in leading cross-functional and distributed teams, managing interdependent workstreams, improving delivery predictability, and translating business priorities into measurable technology outcomes.</p>
+</div>
+<div class="panel principles">
+<div class="principle"><strong>Strategic execution</strong><span>Roadmaps, milestones, portfolio alignment and delivery governance.</span></div>
+<div class="principle"><strong>People leadership</strong><span>Cross-functional team leadership, coaching and stakeholder alignment.</span></div>
+<div class="principle"><strong>Technical breadth</strong><span>AI/ML, data engineering, cloud, APIs, microservices and telecom platforms.</span></div>
+<div class="principle"><strong>Operational discipline</strong><span>Risk, dependencies, releases, cutovers and continuous improvement.</span></div>
+</div>
+</div>
+</div>
+</section>
+<section class="metrics" id="impact">
+<div class="wrap">
+<div class="kicker">02 / Selected Business Impact</div><h2>Outcomes that matter.</h2>
+<p class="intro">Selected results from enterprise programs and platforms led or supported across prior roles.</p>
+<div class="metric-grid" style="margin-top:26px">
+<div class="metric"><b>$537M+</b><span>Customer lifetime value retained through an AI-powered customer-to-agent routing platform.</span></div>
+<div class="metric"><b>$46.3M</b><span>Annual revenue increase associated with the Verizon AI platform.</span></div>
+<div class="metric"><b>15%</b><span>Customer churn reduction associated with the AI-powered routing initiative.</span></div>
+<div class="metric"><b>$200M+</b><span>Annual upsell opportunity enabled by Cisco location-intelligence capabilities.</span></div>
+</div>
+<p class="note">Additional program result: at Lumen, AIOps initiatives reduced production incidents by approximately 70%. Cisco's program also reduced oversold liability from approximately 20% to below 2% and improved search performance by 95%.</p>
+</div>
+</section>
+<section id="expertise">
+<div class="wrap">
+<div class="kicker">03 / Leadership & Core Competencies</div><h2>Leading across the whole program lifecycle.</h2>
+<div class="competencies" style="margin-top:26px">
+<div class="comp"><h3>Program & Portfolio Management</h3><p>Enterprise program execution, integrated planning, roadmaps, milestones, budgets, forecasting and portfolio alignment.</p></div>
+<div class="comp"><h3>Agile & SAFe Leadership</h3><p>Agile transformation, ART coordination, PI planning, Scrum, Kanban, coaching and continuous improvement.</p></div>
+<div class="comp"><h3>Governance & Stakeholders</h3><p>Executive steering, stakeholder communications, decision support, vendor management and escalation leadership.</p></div>
+<div class="comp"><h3>Risk & Delivery Controls</h3><p>RAID management, cross-team dependencies, capacity planning, delivery metrics, OKRs and KPIs.</p></div>
+<div class="comp"><h3>Release & Transformation</h3><p>Release governance, cutover planning, deployment readiness, go-live execution and post-production stabilization.</p></div>
+<div class="comp"><h3>Technology Programs</h3><p>AI/ML, cloud migration, data engineering, application modernization, APIs and enterprise platform integration.</p></div>
+</div>
+</div>
+</section>
+<section id="experience" style="background:#eef2f7">
+<div class="wrap">
+<div class="kicker">04 / Career Journey</div><h2>Professional experience</h2>
+<p class="intro">Progressive experience spanning technical delivery, solution architecture, quality leadership and enterprise program management.</p>
+<div class="timeline" style="margin-top:26px">
+<article class="job"><div><div class="date">JUN 2026 — PRESENT</div><div class="company">Comcast</div><div class="role">Technical Project Manager / Agile Scrum Master<br>Philadelphia, PA</div></div><ul><li>Lead cross-functional Agile delivery across Xfinity Assistant agentic conversational capabilities for customer account and service journeys.</li><li>Coordinate transition of legacy experiences to Google ADK, Gemini Enterprise for Customer Experience (GECX) and Sierra agentic platforms.</li><li>Drive PI and sprint planning, backlog readiness, release governance, risk/dependency management and executive reporting.</li></ul></article>
+<article class="job"><div><div class="date">NOV 2023 — MAY 2026</div><div class="company">Verizon Communications</div><div class="role">Project Manager / Agile Delivery Lead<br>Dallas, TX</div></div><ul><li>Led a business-critical AI/ML customer-to-agent routing program using a PyTorch transformer and Mixture-of-Experts architecture, supporting approximately 25,000 Voice and FiOS agents.</li><li>Program outcomes included $537M+ retained customer lifetime value, $46.3M annual revenue increase and 15% customer churn reduction.</li><li>Directed delivery across AI/ML, data engineering, platform, infrastructure and vendor teams; governed milestones, capacity, risks, releases, cutover and stabilization.</li></ul></article>
+<article class="job"><div><div class="date">AUG 2022 — OCT 2023</div><div class="company">Cisco Systems</div><div class="role">Agile Scrum Lead / Project Manager<br>San Jose, CA</div></div><ul><li>Led enterprise Agile delivery for a geospatial location-intelligence platform supporting service and logistics decisions.</li><li>Program results included $200M+ annual upsell opportunity, oversold liability reduced from approximately 20% to below 2%, and 95% improvement in search performance.</li><li>Coordinated ART execution, PI planning, cross-team dependencies, application modernization, SAP/CRM integrations and Snowflake migration.</li></ul></article>
+<article class="job"><div><div class="date">MAR 2022 — JUL 2022</div><div class="company">American Express</div><div class="role">Agile Champion / Technical Project Manager<br>Phoenix, AZ</div></div><ul><li>Coordinated Agile teams delivering merchant payment-processing and travel-platform modernization initiatives.</li><li>Led SAFe/Scrum execution, capacity and dependency management, stakeholder alignment and delivery governance; partnered with DevSecOps teams on automated security controls in CI/CD.</li></ul></article>
+<article class="job"><div><div class="date">NOV 2017 — FEB 2022</div><div class="company">Lumen Technologies</div><div class="role">Project Manager / Scrum Master<br>Monroe, LA · Tech Mahindra implementation partner</div></div><ul><li>Managed enterprise platform, cloud migration, microservices, CRM, service fulfillment and telecom modernization initiatives.</li><li>Led distributed Agile teams and workstreams, managing program plans, PI objectives, risks, dependencies, release readiness and production support.</li><li>Led AIOps initiatives that reduced production incidents by approximately 70%; also delivered Azure migration, billing-data conversion, Salesforce enhancements and API/microservices integration.</li></ul></article>
+<article class="job"><div><div class="date">DEC 2016 — OCT 2017</div><div class="company">CenturyLink</div><div class="role">Solution Architect<br>Denver, CO · Tech Mahindra implementation partner</div></div><ul><li>Designed OSS/BSS solutions for order capture, order management, provisioning and omnichannel fulfillment; defined APIs, integrations and system interaction flows.</li><li>Supported platform modernization using microservices, containers, Kubernetes and CI/CD, aligned with TM Forum SID/eTOM frameworks.</li></ul></article>
+<article class="job"><div><div class="date">NOV 2012 — NOV 2016</div><div class="company">CenturyLink</div><div class="role">Project Manager / QA Manager<br>Pune, India · Tech Mahindra implementation partner</div></div><ul><li>Managed telecom and network-service delivery, including integrated plans, schedules, budgets, resource utilization, RAID, UAT, cutover and post-production support.</li><li>Led client and executive governance, quality reporting, process maturity and continuous improvement; supported CMMI-aligned practices.</li></ul></article>
+<article class="job"><div><div class="date">JUN 2009 — OCT 2012</div><div class="company">Qwest Communications</div><div class="role">Test Architect<br>Dublin, OH · Tech Mahindra implementation partner</div></div><ul><li>Led global QA teams and enterprise test strategy across UI, API, BDD and order-provisioning systems; governed test automation and release quality.</li></ul></article>
+<article class="job"><div><div class="date">AUG 2005 — MAY 2009</div><div class="company">Earlier Engineering & QA Roles</div><div class="role">Qwest Communications · Venture Infotek (now Atos) · Tata Infotech (now TCS)<br>Pune and Mumbai, India</div></div><ul><li>Built foundational experience in software engineering, test engineering and test leadership.</li></ul></article>
+</div>
+</div>
+</section>
+<section id="technology">
+<div class="wrap">
+<div class="kicker">05 / Technology & Domain Knowledge</div><h2>Technical fluency across enterprise ecosystems.</h2>
+<p class="intro">Technology breadth to engage engineering teams, understand architectural dependencies and guide complex delivery.</p>
+<div class="tech" style="margin-top:24px">
+<span class="tag">PyTorch</span><span class="tag">Transformer Models</span><span class="tag">Mixture of Experts</span><span class="tag">Vertex AI</span><span class="tag">Google ADK</span><span class="tag">BigQuery</span><span class="tag">Azure</span><span class="tag">AWS</span><span class="tag">Microservices</span><span class="tag">REST APIs</span><span class="tag">Kafka</span><span class="tag">Kubernetes</span><span class="tag">OpenShift</span><span class="tag">ETL / Data Engineering</span><span class="tag">CI/CD & DevOps</span><span class="tag">Jira / Jira Align</span><span class="tag">Azure DevOps</span><span class="tag">Rally</span><span class="tag">Smartsheet</span><span class="tag">ServiceNow</span><span class="tag">Power BI</span><span class="tag">Telecom OSS/BSS</span><span class="tag">TM Forum SID/eTOM</span><span class="tag">Banking & Capital Markets</span><span class="tag">ERP & Supply Chain</span><span class="tag">ITIL / ITSM</span>
+</div>
+</div>
+</section>
+<section id="credentials" style="background:#eef2f7">
+<div class="wrap">
+<div class="kicker">06 / Credentials</div><h2>Certifications & education</h2>
+<div class="cert-grid" style="margin-top:24px">
+<div class="cert"><h3>Professional Certifications</h3><p>SAFe 6 Product Owner/Product Manager (POPM) · Certified ScrumMaster (CSM) · ISTQB Certified Test Engineer · AI Skills for SAFe Practice Consultants · Generative AI for Business Leaders</p></div>
+<div class="cert"><h3>Education</h3><p>Bachelor of Engineering, Computer Science<br>Amravati University, Maharashtra, India · 2002</p></div>
+</div>
+</div>
+</section>
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="kicker" style="color:var(--cyan)">07 / Contact</div><h2>Let's connect.</h2>
+<p class="intro">For conversations about Technical Program Management, enterprise transformation, AI-enabled platforms and large-scale technology delivery.</p>
+<div class="contactbox"><div><h3 style="font-size:20px">Ashish Bobade</h3><p>Dallas, Texas · <a href="mailto:ashish.bobade@outlook.com">ashish.bobade@outlook.com</a> · (720) 402-2039</p></div><div class="actions"><a class="btn primary" href="mailto:ashish.bobade@outlook.com">Email Ashish</a><a class="btn secondary" href="assets/Ashish_Bobade_Resume.docx" download>Download Resume</a></div></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Ashish Bobade</span><span>Professional portfolio · Built for GitHub Pages</span></div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
